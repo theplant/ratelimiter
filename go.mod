@@ -4,7 +4,7 @@ go 1.26.12
 
 require (
 	github.com/go-sql-driver/mysql v1.10.2
-	github.com/jackc/pgx/v5 v5.14.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/pkg/errors v0.9.1
 	github.com/qor5/x/v3 v3.2.1-0.20260515090943-65b6f4f15c42
 	github.com/redis/go-redis/v9 v9.16.0
